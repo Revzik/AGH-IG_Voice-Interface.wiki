@@ -1,0 +1,1 @@
+duuużo wiedzy tu będzie, zobaczycie XD

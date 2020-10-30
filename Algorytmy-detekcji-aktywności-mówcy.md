@@ -1,4 +1,6 @@
 duuużo wiedzy tu będzie, zobaczycie XD
+***
+
 
 https://fc.put.poznan.pl/sites/default/files/Weychan_streszczenie.pdf
 http://hps.biblos.pk.edu.pl/ST/2013/09/100000274580/100000274580_Makowski_AutomatyczneRozpoznawanie.pdf

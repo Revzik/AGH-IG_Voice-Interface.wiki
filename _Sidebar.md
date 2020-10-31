@@ -14,8 +14,8 @@
 * [Transformacja Hamminga](https://github.com/Revzik/Voice-Interface/wiki/Transformacja-Hamminga)
 * [Bank filtrów melowych](https://github.com/Revzik/Voice-Interface/wiki/Bank-filtr%C3%B3w-melowych)
 
-**_Parametryzacja sygnału_**
-* [HFCC](https://github.com/Revzik/Voice-Interface/wiki/HFCC)
-* [MFCC](https://github.com/Revzik/Voice-Interface/wiki/MFCC)
+   **_Parametryzacja sygnału_**
+   * [HFCC](https://github.com/Revzik/Voice-Interface/wiki/HFCC)
+   * [MFCC](https://github.com/Revzik/Voice-Interface/wiki/MFCC)
 
        

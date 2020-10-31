@@ -17,5 +17,5 @@
 * [HFCC](https://github.com/Revzik/Voice-Interface/wiki/HFCC)
 * [MFCC](https://github.com/Revzik/Voice-Interface/wiki/MFCC)
 
-*[Bank filtrów melowych](https://github.com/Revzik/Voice-Interface/wiki/Bank-filtr%C3%B3w-melowych)
+* [Bank filtrów melowych](https://github.com/Revzik/Voice-Interface/wiki/Bank-filtr%C3%B3w-melowych)
        

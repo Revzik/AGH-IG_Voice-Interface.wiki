@@ -2,13 +2,13 @@
 
 * [Home](https://github.com/Revzik/Voice-Interface/wiki)
 
-**Organisational matters**
+## **Organisational matters**
 
 * [Literature list](https://github.com/Revzik/Voice-Interface/wiki/Literature-list)
 * [Notes from classes](https://github.com/Revzik/Voice-Interface/wiki/Notes-from-classes)
 
-**Knowledge base**
-
+## **Knowledge base**
+### **Obszar 1 - Analiza sygnału mowy**
 * [Algorytmy detekcji aktywności mówcy (VAD)](https://github.com/Revzik/Voice-Interface/wiki/Algorytmy-detekcji-aktywno%C5%9Bci-m%C3%B3wcy)
 * [Preemfaza](https://github.com/Revzik/Voice-Interface/wiki/Preemfaza)
 * [Transformacja Hamminga](https://github.com/Revzik/Voice-Interface/wiki/Transformacja-Hamminga)
@@ -22,4 +22,6 @@
    **_Uczenie i rozpoznawanie jednostek fonetycznych_**
    * [DTW (Dynamic Time Warping)](https://github.com/Revzik/Voice-Interface/wiki/DTW---Narz%C4%99dzie-marszczenia-czasowego)
    * [GMM (Gaussian Mixture Model)](https://github.com/Revzik/Voice-Interface/wiki/GMT---Gaussian-Mixture-Model)
+
+### **Obszar 2 - Synteza sygnału mowy**
        

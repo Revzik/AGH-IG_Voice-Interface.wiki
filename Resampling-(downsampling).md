@@ -1,0 +1,3 @@
+- przepróbkowywanie
+- decymacja - zmniejszenie ilości próbek 
+- filtryantyalisaingowe

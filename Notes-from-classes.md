@@ -66,5 +66,45 @@ Jeszcze raz zabierz mnie do pierwszej łzy traararararar XDXD
 SYNTEZA:
 - nagrania w wav (audio nagrania) -> przepróbkowanie do 8kHz (warto pamiętać o filtrach antyalisingowych)
 - przepróbkowywanie - downsampling (filtr dolnoprzepustowy 8kHz -> sprawdzamy krotność - co którą próbkę mamy zabrać) **MOŻNA UŻYĆ GOTOWEJ FUNKCJI, ALE JAK NIE ROBILIŚMY TO WARTO !**
+- **odejmowanie wartości średniej z sygnału WAŻNE ** od każdej próbki 
+- wykrycie czy dana ramka jest dźwięczna czy bezdźwięczna - ton krtaniowy (metoda autokorelacji) 
+
+***
+JAK ZROBIĆ AUTOKORELACJE ?
+korelacja własna - autokorelacja 
+
+Sygnał zawiera n próbek - całka (autokorlacja)
+- normowanie (dzielenie przez ilość sum) **ZALECA PRZEZ ILOŚĆ SUM !!!**
+- patrzymy na pierwszy pik (sprawdzamy co do czasu) wtedy tam jest f0 0 dźwięczna (1 - dżwieczna, 0 - bezdźwięczna)
+- trzeba **LPC** - chcemy uzyskać obwiednie widmową f od t 
+- LPC ustalenie transmitancji, czyli po prostu filtracja w dziedzinie czasu (RZĄD FILTRA 10) ZANIM PRZESUNIEMY RAMKE ROBIMY LPC 
+- w prostym systemie do syntezowania nie przechowuje się pojedynczych fonemów (tego co odpowaida w mowie pisanej literom). W Polce transkrypcja fonetyczna odbywa się na dwóch systemach IPA i SAMPA. Delikatne różnice jak ten zapis powstaje - system taki jak na dworcach kolejowych. 
+- **my syntezujemy całe słowa**
+- odsłuchiwanie -> pobieranie z danego katalogu macierz i odtwarzamy w taki sposób, że wykonujemy **filtrację syntetycznego pobudzenia **: 
+
+**xs(n) = wzmocnienie * pobudzenie** (dzwięczny/bezdzwieczny) (- korekty: ewentualnie, jak nie bedzie działać)
+
+
+***
+> ROZPOZANWANIE propozycje Kłaczyńskiego 
+- mamy sygnały nagrane:
+1. przetwarzeanie wstępne 
+   -> przepróbkowanie do 8 kHz 
+   -> usówanie wartości średniej z nagrania 
+   -> skalowanie, albo wastość szczytowa albo RMS (chcemy aby system był niezależny do głośności) 
+   -> preemfaza - filtr pierwszego rzędu 
+2. prosty algorytm detekcji aktywności mówcy - opcjonalnei (wykrywanie czy ktoś mówi czy nie) 
+3. ramkowanie frame - 25 - 30 ms (okno Hamminga)
+4. obrazy STFT, multitaper, **MFCC**,HFCC
+   Jeśli mamy ramke czasu  -> robimy FFT -> na to widmo nakładamy flitry (mogą być filtry trójkątne i inne też) -> mnożenie wartości widma z danej ramki razy konkretna wagę z filtra i sumuje się i przetrzymuje jako wartość współczynnika (jeżeli w banku bedzie 14 filtrów to bedziemy mieć wektor o 14 współczynnikach)  
+
+**5.JAKI SYSTEM ROZPOZNAWANIA PRZYJĄĆ? MAMY POMYŚLEĆ**
+
+DTW - poczytać ważne, jak to poczytamy to będziemy widzieć jaka technika rozpoznawania:
+- analiza statystyczna dąży do GMM
+- czy probabilistyczne HMM
+- zwykły klasyfikator -> bramka sprawdzająca wartości współczynników po zsumowaniu 
+
+
 
 

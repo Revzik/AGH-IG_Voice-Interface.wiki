@@ -24,4 +24,6 @@
    * [GMM (Gaussian Mixture Model)](https://github.com/Revzik/Voice-Interface/wiki/GMT---Gaussian-Mixture-Model)
 
 ### **Obszar 2 - Synteza sygnału mowy**
+* [Autokorelacja](https://github.com/Revzik/Voice-Interface/wiki/Funkcja-autokorelacji)
+* [LPC (Linear Predictive Coding)](https://github.com/Revzik/Voice-Interface/wiki/LPC---Linear-Predictive-Coding)
        

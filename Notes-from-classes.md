@@ -57,3 +57,14 @@ Uczenie i rozpoznawanie jesdnostek fonetycznych:
 - fukncja rozpoznawania wykreowywania dźwięczności ramiki - rozpoznajemy poprzez obecność **tonu podstawowego** f0 (funkcja autokorelacji w dziedzinie czasu - **NAJLEPSZE !**)
 - LPC - liniowe kodowanie predykcyjne - **rząd filtru 10** (wystarczy) 
 - z LPC mamy: współczynniki predykcji, wzmocnienie oraz czy dźwieczny, czy bezdźwięczny
+
+***
+
+## Projektowe 2 - 28.10.2020 r.
+Jeszcze raz zabierz mnie do pierwszej łzy traararararar XDXD
+
+SYNTEZA:
+- nagrania w wav (audio nagrania) -> przepróbkowanie do 8kHz (warto pamiętać o filtrach antyalisingowych)
+- przepróbkowywanie - downsampling (filtr dolnoprzepustowy 8kHz -> sprawdzamy krotność - co którą próbkę mamy zabrać) **MOŻNA UŻYĆ GOTOWEJ FUNKCJI, ALE JAK NIE ROBILIŚMY TO WARTO !**
+
+

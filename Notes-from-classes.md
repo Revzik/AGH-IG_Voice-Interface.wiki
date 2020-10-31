@@ -34,8 +34,7 @@ Jeżeli mamy mowe w sygnale to jest: preemfaza -> okinkowanie -> fft -> widmo li
 > Co robimy z sygnałem?
 Przemnażamy widmo razy kształt obwiedni danego kształtu filtru - mamy jededen współczynnik (to się nazywa widmo melowe) -> potem logarytmowanie -> odwrotna transformata cosinusowa -> mamy współczynniki melowe w danej ramki czasu 
 
-- parametryzacja sygnału: MFCC, HFCC : **WEJŚCIE DO INTERFACE** 
-   1. HFCC - zmodyfikowane paramtry HFCC innaczej jest szerokość filtrów melowych - zależy od częstotliwości środkowej. W zakresie od 0,1 Hz do 6,5 kHz 
+   2. HFCC - zmodyfikowane paramtry HFCC innaczej jest szerokość filtrów melowych - zależy od częstotliwości środkowej. W zakresie od 0,1 Hz do 6,5 kHz 
 
 - współczynniki cepstralne - normowanie histogramów - **BARDZO WAŻNE PRZY SKALOWANIU I NORMALIZACJI RMS W DZIEDZINIE CZASU **, dobrze działają **dyskretne/ukryte modele Markova**
 

@@ -15,10 +15,12 @@
 * [Transformacja Hamminga](https://github.com/Revzik/Voice-Interface/wiki/Transformacja-Hamminga)
 
    **_Parametryzacja sygnału_**
-   * [HFCC](https://github.com/Revzik/Voice-Interface/wiki/HFCC)
-   * [MFCC](https://github.com/Revzik/Voice-Interface/wiki/MFCC)
+   * [HFCC (Human Factor Cepstral Coefficients)](https://github.com/Revzik/Voice-Interface/wiki/HFCC)
+   * [MFCC (Mel-Frequency Cepstral Coefficients)](https://github.com/Revzik/Voice-Interface/wiki/MFCC)
    * [Bank filtrów melowych](https://github.com/Revzik/Voice-Interface/wiki/Bank-filtr%C3%B3w-melowych)
    * [HMM (Hidden Markov Model)](https://github.com/Revzik/Voice-Interface/wiki/HMM---Hidden-Markov-Model)
+   * [STFT (Short-Time Fourier Transform)](https://github.com/Revzik/Voice-Interface/wiki/STFT---Short-Time-Fourier-transform)
+   * [Multitaper](https://github.com/Revzik/Voice-Interface/wiki/Multitaper)
    
    **_Uczenie i rozpoznawanie jednostek fonetycznych_**
    * [DTW (Dynamic Time Warping)](https://github.com/Revzik/Voice-Interface/wiki/DTW---Narz%C4%99dzie-marszczenia-czasowego)

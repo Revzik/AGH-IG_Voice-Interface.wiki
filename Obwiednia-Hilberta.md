@@ -1,0 +1,1 @@
+tumoże coś będzie a może nie XD

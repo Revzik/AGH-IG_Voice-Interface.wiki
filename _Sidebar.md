@@ -28,6 +28,6 @@
 * [Resampling - downsampling](https://github.com/Revzik/Voice-Interface/wiki/Resampling-(downsampling))
 
    **_Obwiednia sygnału w osi f_**
-* [LPC (Linear Predictive Coding)](https://github.com/Revzik/Voice-Interface/wiki/LPC---Linear-Predictive-Coding)
-* [Obwiednia Hilberta](https://github.com/Revzik/Voice-Interface/wiki/Obwiednia-Hilberta)
+   * [LPC (Linear Predictive Coding)](https://github.com/Revzik/Voice-Interface/wiki/LPC---Linear-Predictive-Coding)
+   * [Obwiednia Hilberta](https://github.com/Revzik/Voice-Interface/wiki/Obwiednia-Hilberta)
 

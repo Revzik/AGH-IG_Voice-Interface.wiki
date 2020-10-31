@@ -10,3 +10,4 @@
 **Knowledge base**
 
 * [Algorytmy detekcji aktywności mówcy (VAD)](https://github.com/Revzik/Voice-Interface/wiki/Algorytmy-detekcji-aktywno%C5%9Bci-m%C3%B3wcy)
+* [Preemfaza](https://github.com/Revzik/Voice-Interface/wiki/Preemfaza)

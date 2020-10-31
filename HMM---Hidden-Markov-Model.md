@@ -1,0 +1,1 @@
+ukryte modele markowa (dykretne procesy Markova)

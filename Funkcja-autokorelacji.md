@@ -1,0 +1,1 @@
+do celu rozpoznawania tonu podstawowego, żeby wykryć dźwięczność/bezdźwięczność

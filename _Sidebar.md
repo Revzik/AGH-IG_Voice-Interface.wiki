@@ -26,4 +26,5 @@
 ### **Obszar 2 - Synteza sygnału mowy**
 * [Autokorelacja](https://github.com/Revzik/Voice-Interface/wiki/Funkcja-autokorelacji)
 * [LPC (Linear Predictive Coding)](https://github.com/Revzik/Voice-Interface/wiki/LPC---Linear-Predictive-Coding)
+* [Resampling - downsampling](https://github.com/Revzik/Voice-Interface/wiki/Resampling-(downsampling))
        

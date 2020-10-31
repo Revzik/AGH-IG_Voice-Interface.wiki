@@ -13,5 +13,6 @@
 * [Preemfaza](https://github.com/Revzik/Voice-Interface/wiki/Preemfaza)
 * [Transformacja Hamminga](https://github.com/Revzik/Voice-Interface/wiki/Transformacja-Hamminga)
 **Parametryzacja sygnału**
-
+* [HFCC](https://github.com/Revzik/Voice-Interface/wiki/HFCC)
+* [MFCC](https://github.com/Revzik/Voice-Interface/wiki/MFCC)
        

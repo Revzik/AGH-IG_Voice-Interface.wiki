@@ -55,4 +55,5 @@ Uczenie i rozpoznawanie jesdnostek fonetycznych:
   1. sygnał -> synteza (bank fonemów) -> rozpoznawanie 
 - mamy nagrania -> **przepróbkowanie (do 8 kHz)** -> stosujemy **25%** nakładkowania -> szerokość okna **25-30ms**
 - fukncja rozpoznawania wykreowywania dźwięczności ramiki - rozpoznajemy poprzez obecność **tonu podstawowego** f0 (funkcja autokorelacji w dziedzinie czasu - **NAJLEPSZE !**)
-- LPC - liniowe kodowanie predykcyjne 
+- LPC - liniowe kodowanie predykcyjne - **rząd filtru 10** (wystarczy) 
+- z LPC mamy: współczynniki predykcji, wzmocnienie oraz czy dźwieczny, czy bezdźwięczny

@@ -9,6 +9,7 @@
 
 ## **Knowledge base**
 ### **Obszar 1 - Analiza sygnału mowy**
+
 * [Algorytmy detekcji aktywności mówcy (VAD)](https://github.com/Revzik/Voice-Interface/wiki/Algorytmy-detekcji-aktywno%C5%9Bci-m%C3%B3wcy)
 * [Preemfaza](https://github.com/Revzik/Voice-Interface/wiki/Preemfaza)
 * [Transformacja Hamminga](https://github.com/Revzik/Voice-Interface/wiki/Transformacja-Hamminga)
@@ -24,6 +25,7 @@
    * [GMM (Gaussian Mixture Model)](https://github.com/Revzik/Voice-Interface/wiki/GMT---Gaussian-Mixture-Model)
 
 ### **Obszar 2 - Synteza sygnału mowy**
+
 * [Autokorelacja](https://github.com/Revzik/Voice-Interface/wiki/Funkcja-autokorelacji)
 * [Resampling - downsampling](https://github.com/Revzik/Voice-Interface/wiki/Resampling-(downsampling))
 

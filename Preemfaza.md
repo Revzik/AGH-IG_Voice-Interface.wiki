@@ -11,7 +11,7 @@ Pre-Emphasis filter is useful in several ways:
 
 The pre-emphasis filter can be applied to a signal x using the first order filter in the following equation:
 
-                                                                      y(t)=x(t)−αx(t−1)
+                                              y(t)=x(t)−αx(t−1)
 
 which can be easily implemented using the following line, where typical values for the filter coefficient (α) are **0.95** or **0.97**, pre_emphasis = 0.97:
 

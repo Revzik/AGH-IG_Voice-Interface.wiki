@@ -9,3 +9,6 @@ _To be updated regularly_
       _źródło prywatne_
 ***
 ![](https://media.giphy.com/media/3R9LDINpbGX2o/giphy.gif)
+
+1. Praca z sygnałem 
+https://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html

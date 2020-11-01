@@ -34,4 +34,6 @@ GMMs have been used for feature extraction from speech data
 * [Film na Youtube - podstawy](https://www.youtube.com/watch?v=Rkl30Fr2S38&ab_channel=mathematicalmonk)
 * [Film na Youtube - bardziej algorytmiczne'/matematyczne podejście, wzory](https://www.youtube.com/watch?v=qMTuMa86NzU&ab_channel=AlexanderIhler)
 * [Przykład Python](https://jakevdp.github.io/PythonDataScienceHandbook/05.12-gaussian-mixtures.html)
+* [Wykład ze Stanfordu o GMM](http://statweb.stanford.edu/~tibs/stat315a/LECTURES/em.pdf)
+* [Zbiór artykułów o GMM](https://www.sciencedirect.com/topics/engineering/gaussian-mixture-model)
 

@@ -52,5 +52,5 @@ AUC (ang. area under curve) – wielkość pola pod krzywą ROC mieści się w p
 * [Artykuł (po polsku ) z wytłumaczeniem - tylko wstęp, później opis programu](https://media.statsoft.pl/_old_dnn/downloads/krzywe_roc_czyli_ocena_jakosci.pdf)
 * [Bardzo dobry teoretyczny wstęp, przystępnie](https://mathspace.pl/matematyka/receiver-operating-characteristic-krzywa-roc-czyli-ocena-jakosci-klasyfikacji-czesc-7/)
 * [Artykuł - teoria + kody w R](http://zsi.tech.us.edu.pl/~nowak/smad/SMAD_roc.pdf)
-
+* [Implementacja w Pythonie](https://www.youtube.com/watch?v=uVJXPPrWRJ0&ab_channel=DataProfessor)
 

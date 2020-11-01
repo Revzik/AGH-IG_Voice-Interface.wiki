@@ -6,6 +6,7 @@
 
 * [Literature list](https://github.com/Revzik/Voice-Interface/wiki/Literature-list)
 * [Notes from classes](https://github.com/Revzik/Voice-Interface/wiki/Notes-from-classes)
+* [Speech-Processing -example](https://github.com/Revzik/Voice-Interface/wiki/Speech-Processing--Filter-banks,-Mel-Frequency-Cepstral-Coefficients-(example))
 
 ## **Knowledge base**
 ### **Obszar 1 - Analiza sygnału mowy**

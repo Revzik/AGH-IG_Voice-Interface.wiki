@@ -56,6 +56,8 @@ rozpoznawaniu mowy
 
 ### Inne źródła
 [Filmik na jutubach wyjaśniający temat ](https://www.youtube.com/watch?v=4_SH2nfbQZ8&ab_channel=ValerioVelardo-TheSoundofAI)
+
 [Bardzo przystępne wytłumaczenie](https://medium.com/prathena/the-dummys-guide-to-mfcc-aceab2450fd)
+
 [Odpowiedź na pytanie - jakich cech oprócz MFCC można używać do identyfikacji sygnału?](https://www.researchgate.net/post/What_is_Mfcc_and_how_to_know_which_part_of_signal_mfc_coefficient_are_important_to_train_a_neural_network_model)
 

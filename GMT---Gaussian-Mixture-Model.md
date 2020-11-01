@@ -18,12 +18,12 @@ ANN (ang. Artificial Neural Networks).
 
 GMMs have been used for feature extraction from speech data
 ***
-### Algorytm:
+### Algorytm EM:
 
-1.Podziel histogram na części - każda część odpowiada współczynnikowi Gaussa reprezentującego daną cechę (części są chyba tylko 2)
-1.Wyliczamy średnią i wariancję dla każdego współczynnika i przydzielami im wagę (dla 2 - 0,5)
-1.Wyliczamy nowe średnie, wariancje i wagi dla każdego komponentu według wzorów
-1.Powtarzamy krok 3 póki parametry nie zbliżą się do początkowych 
+1. Podziel histogram na części - każda część odpowiada współczynnikowi Gaussa reprezentującego daną cechę (części są chyba tylko 2)
+1. Wyliczamy średnią i wariancję dla każdego współczynnika i przydzielami im wagę (dla 2 - 0,5)
+1. Wyliczamy nowe średnie, wariancje i wagi dla każdego komponentu według wzorów
+1. Powtarzamy krok 3 póki parametry nie zbliżą się do początkowych 
 
 <a href="https://ibb.co/vQWMsq8"><img src="https://i.ibb.co/1dN4sQx/Przechwytywanie.png" alt="Przechwytywanie" border="0"></a>
 ***

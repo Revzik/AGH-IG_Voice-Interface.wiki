@@ -15,3 +15,6 @@ The pre-emphasis filter can be applied to a signal x using the first order filte
 
 which can be easily implemented using the following line, where typical values for the filter coefficient (α) are **0.95** or **0.97**, pre_emphasis = 0.97:
 
+emphasized_signal = numpy.append(signal[0], signal[1:] - pre_emphasis * signal[:-1])
+
+

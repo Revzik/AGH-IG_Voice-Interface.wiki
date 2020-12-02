@@ -1,5 +1,7 @@
 Wbrew pozorom sieć jest chyba najprostsza w działaniu
 
+https://www.youtube.com/watch?v=aircAruvnKk
+
 ![](https://www.kdnuggets.com/wp-content/uploads/deep-neural-network.jpg)
 
 Modelujemy sobie strukturę na wzór tej na obrazku. 

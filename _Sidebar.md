@@ -26,7 +26,7 @@
    * [DTW (Dynamic Time Warping)](https://github.com/Revzik/Voice-Interface/wiki/DTW---Narz%C4%99dzie-marszczenia-czasowego)
    * [GMM (Gaussian Mixture Model)](https://github.com/Revzik/Voice-Interface/wiki/GMT---Gaussian-Mixture-Model)
    * [HMM (Hidden Markov Model)](https://github.com/Revzik/Voice-Interface/wiki/HMM---Hidden-Markov-Model)
-   * [DMM (Deep Neural Network)](https://github.com/Revzik/Voice-Interface/wiki/DNN-(Deep-Neural-Network))
+   * [DNN (Deep Neural Network)](https://github.com/Revzik/Voice-Interface/wiki/DNN-(Deep-Neural-Network))
    * [Krzywe ROC (Receiver Operating Characteristic)](https://github.com/Revzik/Voice-Interface/wiki/Krzywe-ROC-(Receiver-Operating-Characteristic))
 
 ### **Obszar 2 - Synteza sygnału mowy**

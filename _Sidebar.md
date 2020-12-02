@@ -23,6 +23,7 @@
    * [Multitaper](https://github.com/Revzik/Voice-Interface/wiki/Multitaper)
    
    **_Uczenie i rozpoznawanie jednostek fonetycznych_**
+   * [DNN (Deep Neural Network)](https://github.com/Revzik/Voice-Interface/wiki/DNN-(Deep-Neural-Network))
    * [DTW (Dynamic Time Warping)](https://github.com/Revzik/Voice-Interface/wiki/DTW---Narz%C4%99dzie-marszczenia-czasowego)
    * [GMM (Gaussian Mixture Model)](https://github.com/Revzik/Voice-Interface/wiki/GMT---Gaussian-Mixture-Model)
    * [HMM (Hidden Markov Model)](https://github.com/Revzik/Voice-Interface/wiki/HMM---Hidden-Markov-Model)

@@ -8,9 +8,11 @@ Założenia krzywych:
 * całkowita "wartość modelu" (pole pod wykresem) powinna się sumować do 1
 
 Krzywe te można aproksymować stosując algorytm EM:
+
 E - Expectation
 * zaczynamy z losowymi wartościami średnich, wariancji i wagi dla N krzywych
 * obliczamy jak dane pasują do modelu
+
 M - Maximisation
 * zmieniamy wartości średnich, wariancji i wagi tak, aby pasowały lepiej
 

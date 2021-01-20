@@ -105,5 +105,18 @@ DTW - poczytać ważne, jak to poczytamy to będziemy widzieć jaka technika roz
 - zwykły klasyfikator -> bramka sprawdzająca wartości współczynników po zsumowaniu 
 
 
+***
+# Synteza:
+
+
+
+założenia - syntezę wykonujemy dla każdej osoby osobno!
+wykonujemy subiektywną ocenę, czy synteza działa
+
+1) RAMKOWANIE - funkcja windowing u nas
+2) AUTOKORELACJA - z notebooków 
+3) LPC
+5) xs(n)= wzmocnienie * pobudzenie + ew. korekty
+(ramka dźwięczna to pobudzenie tonalne, ramka bezdźwięczna to pobudzenie tonowe)
 
 

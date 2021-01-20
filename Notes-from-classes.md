@@ -114,8 +114,9 @@ założenia - syntezę wykonujemy dla każdej osoby osobno!
 wykonujemy subiektywną ocenę, czy synteza działa
 
 1) RAMKOWANIE - funkcja windowing u nas
-2) AUTOKORELACJA - z notebooków, w celu wyznaczenia tonalności
-3) LPC
+2) AUTOKORELACJA dla każdej ramki - z notebooków, w celu wyznaczenia tonalności. Jeżeli pierwsze maximum znajduje się w przedziale odpowiadającym częstotliwości ludzkiej mowy, to pobudzenie tonalne, jeżeli nie, to szumowe. Zwracamy boolean czy pobudzenie szumowe czy tonalne. Zakresy fmin fmax można wpipczyć do konfiga.
+3) LPC dla każdej ramki - liczymy LPC dla 10 filtrów predykcji (ilość filtrów może być w konfigu) czy tam wielomian 10 stopnia
+4) Zapisanie tonalności + LPC do jakiejś macierzy (albo skonstuować macierz - tonalność zapisać na indeksie 0 jako wartość 0 lub 1 i dokleić do tego wektor LPC; albo stworzyć klasę np. SynthFrame, która by miała zmienną boolean tonal oraz tablicę na wartości LPC i zrobić listę takich SynthFrame)
 5) xs(n)= wzmocnienie * pobudzenie + ew. korekty
 (ramka dźwięczna to pobudzenie tonalne, ramka bezdźwięczna to pobudzenie tonowe)
 
